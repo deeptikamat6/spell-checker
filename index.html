@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Spell Checker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>✨ Smart Spell Checker</h1>
+
+    <!-- Word Checker -->
+    <input type="text" id="word" placeholder="Enter word" onkeyup="autoCheck()">
+    <button onclick="checkWord()">Check</button>
+
+    <h3 id="status"></h3>
+    <ul id="suggestions"></ul>
+
+    <hr>
+
+    <!-- Sentence Checker -->
+    <textarea id="sentence" placeholder="Enter sentence"></textarea>
+    <button onclick="checkSentence()">Check Sentence</button>
+
+    <h3 id="sentenceStatus"></h3>
+    <p id="sentenceResult"></p>
+
+    <hr>
+
+    <!-- Add Word -->
+    <input type="text" id="newWord" placeholder="Add new word">
+    <button onclick="addWord()">Add</button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
